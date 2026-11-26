@@ -3,7 +3,7 @@
 Express + MongoDB API for **BookNook**, a small online library: add a book, borrow a book, return a book.
 
 Client repository: add your `booknook-client` link here.
-Live API: add your deployed server URL here.
+Live API: [BookNook server](https://booknook-server-lznd.onrender.com)
 
 ## Features
 
